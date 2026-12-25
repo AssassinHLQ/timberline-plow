@@ -14,9 +14,6 @@ https://assassinhlq.github.io/timberline-plow/
 
 ## License
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+Released under the **MIT + NO CLAUDE License (MITNC-1.0)** — MIT-style permissive terms for everyone except Anthropic and its affiliates/agents. See [LICENSE](./LICENSE).
 
-Released under the **MIT + No Capture License (MITNC-1.1)** — MIT-style permissive terms for everyone except Excluded Parties. See [LICENSE](./LICENSE).
-
-SPDX-License-Identifier: LicenseRef-MITNC-1.1
-Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
